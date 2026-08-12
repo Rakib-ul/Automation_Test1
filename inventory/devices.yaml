@@ -1,0 +1,13 @@
+switches:
+
+  - name: SW1
+    ip: 192.168.136.10
+    device_type: cisco_ios
+
+  - name: SW2
+    ip: 192.168.136.11
+    device_type: cisco_ios
+
+  - name: SW3
+    ip: 192.168.136.12
+    device_type: cisco_ios
